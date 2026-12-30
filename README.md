@@ -6,6 +6,19 @@ My daughter loves tapping the keyboard while watching YouTube. TinyPause lets th
 
 **macOS 12+ · Intel and Apple silicon · Objective-C**
 
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://www.producthunt.com/products/tinypause?embed=true&amp;utm_source=embed&amp;utm_medium=post_embed"><img alt="TinyPause" src="https://ph-files.imgix.net/3b75d636-aa1a-444b-a617-4c4f752617d3.png?auto=compress,format&amp;codec=mozjpeg&amp;cs=strip&amp;fit=crop&amp;h=80&amp;w=80" width="64" height="64"></a>
+    </td>
+    <td valign="middle">
+      <strong>TinyPause</strong><br>
+      Lock your Mac's keyboard without interrupting the fun.<br>
+      <a href="https://www.producthunt.com/products/tinypause?embed=true&amp;utm_source=embed&amp;utm_medium=post_embed"><strong>Check it out on Product Hunt →</strong></a>
+    </td>
+  </tr>
+</table>
+
 Try the 15-second test before using the untimed lock. TinyPause needs Accessibility access. It filters input locally without saving typed text or sending events over the network. Touch Bar protection is partial.
 
 ## Build and install on your Mac
