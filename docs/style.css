@@ -1,0 +1,69 @@
+*{box-sizing:border-box}
+:root{--ink:#211c35;--violet:#6541dc;--paper:#fffcf7}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.wrap{width:min(86%,1160px);margin:auto}
+a{color:inherit;text-decoration:none;font-weight:600}
+header,footer,nav,.brand,.git,.primary,.actions,.keys,.switch,.code{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:25px 0;gap:20px}
+.brand{font-size:24px;letter-spacing:-1px;font-weight:800;gap:7px}
+nav{gap:36px}
+nav,.git,footer{font-size:15px}
+.git,.primary{width:fit-content;gap:9px;border-radius:30px}
+.git{border:1px solid #d8d4dc;padding:10px 20px}
+a:hover{color:var(--violet)}
+.hero,.split{display:grid;align-items:center}
+.hero{grid-template-columns:48% 52%;padding:clamp(56px,6vw,108px) 0 clamp(74px,8vw,128px)}
+.cat{width:110%;height:auto;filter:drop-shadow(0 22px 16px #5728761c);margin-left:-2%;transform:rotate(-3deg)}
+h1,h2{letter-spacing:-.066em;line-height:1.01;margin:0;font-weight:800}
+h1{font-size:clamp(48px,6.9vw,93px)}
+h1 span{color:var(--violet)}
+p{color:#585467;font-size:18px;max-width:46ch;margin:22px 0}
+.hero p{font-size:clamp(17px,1.5vw,21px);max-width:40ch;margin:26px 0 30px}
+.actions{gap:25px;flex-wrap:wrap}
+.primary{color:white;background:var(--violet);padding:16px 25px;box-shadow:0 5px 0 #4526aa;transition:transform .15s}
+.primary:hover{color:white;background:#5230c8;transform:translateY(-2px)}
+.hero small{display:block;margin-top:24px;color:#676172;font-size:14px}
+b{margin:0 5px}
+#how,#faq{background:#f0edff}
+.split{grid-template-columns:1fr 1fr;gap:8%;padding:100px 0}
+h2{font-size:clamp(38px,4vw,58px);line-height:1.06}
+.mac{position:relative;box-shadow:0 14px 36px #28144f20;border-radius:18px;overflow:hidden}
+.mac img{width:100%;height:auto;vertical-align:middle}
+.mac .window{position:absolute;width:74%;left:13%;top:17%;border-radius:6% / 9%;box-shadow:0 9px 20px #1510204d}
+#menu{position:absolute;inset:0}
+.switch{width:fit-content;border-radius:40px;padding:5px;background:#e1dcf6;margin:25px auto 0}
+button{font:inherit;font-weight:600;font-size:14px;cursor:pointer;background:transparent;border:none;color:inherit;border-radius:30px;padding:9px 17px}
+button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #29204318}
+.keys{gap:9px}
+kbd{display:grid;place-items:center;font:600 24px/1.2 system-ui;background:white;border-radius:11px;padding:7px;min-width:62px;height:65px;border:1px solid #dad4ee;box-shadow:0 4px #d7d0ea}
+kbd small{font-size:11px;font-weight:500}
+.note,li p{font-size:16px}
+.note a{color:var(--violet)}
+ol{margin:0;counter-reset:step;list-style:none;padding-left:49px}
+li{position:relative;font-size:20px}
+li:before{counter-increment:step;content:counter(step);position:absolute;left:-49px;top:0;width:32px;line-height:32px;font-size:16px;border-radius:100%;text-align:center;background:#ebe6ff;color:#5430c4;font-weight:bold}
+li p{margin:6px 0 26px}
+.code{padding:8px 10px 8px 17px;background:var(--ink);color:white;justify-content:space-between;border-radius:12px;margin:12px 0;font-size:15px}
+.code button{background:#ffffff20}
+#faq{padding:80px 0}
+#faq .wrap{max-width:800px}
+details{border-bottom:1px solid #d7d0ea}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:19px;font-weight:600;padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--violet);font-size:25px}
+details[open] summary:after{content:'−'}
+details p{max-width:68ch;margin-top:0}
+#faq h2{margin-bottom:22px}
+footer .brand{margin-right:auto;font-size:19px}
+@media(max-width:1000px){
+.wrap{width:90%}.actions{gap:16px;font-size:14px}.primary{padding:14px 18px}.cat{width:105%}.split{gap:5%}.hero small{font-size:12px}
+}
+@media(max-width:800px){
+nav{display:none}header{padding:15px 0}.brand{font-size:21px}.git{padding:8px 14px}
+.hero,.split{grid-template-columns:100%;gap:40px;padding:58px 0}
+.hero{text-align:center;padding-top:36px}.hero p{margin:22px auto}.cat{width:100%;max-width:520px;margin:auto}
+h1{font-size:clamp(48px,13.5vw,80px)}.actions{justify-content:center}
+.split{max-width:540px}.preview{order:2}#faq{padding:58px 0}
+footer{flex-wrap:wrap;gap:14px;font-size:13px}
+}
+@media(max-width:390px){.actions{flex-direction:column;gap:22px}.code{font-size:12px;padding-left:8px}.code button{padding:7px}.keys{gap:6px}kbd{min-width:55px}footer .brand{width:100%}}
