@@ -13,7 +13,7 @@ Try the 15-second test before using the untimed lock. TinyPause needs Accessibil
 TinyPause is distributed as source code. You need Apple's Command Line Tools or Xcode. No paid developer membership, signing certificate or administrator privileges are needed to run the build script.
 
 1. On GitHub, select **Code → Download ZIP** and extract it, or clone the repository with Git.
-2. In Terminal, type `cd ` with a trailing space, drag the extracted or cloned folder into Terminal and press Return.
+2. In Terminal, type `cd ` with a trailing space, drag the extracted or cloned folder into Terminal and press Enter.
 3. Review `Install.command`, then run it from that folder.
 
 ```bash
