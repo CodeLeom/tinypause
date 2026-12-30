@@ -1,0 +1,12 @@
+.DS_Store
+build/
+dist/
+*.app/
+*.pkg
+*.zip
+*.p12
+*.cer
+*.key
+*.p8
+*.mobileprovision
+.env*
